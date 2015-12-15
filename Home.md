@@ -24,3 +24,7 @@ Welcome to the 2dprocessing wiki!
 <br>~12/10 ジャンプ、罠を実装
 <br>~01/25 敵AIの作成
 <br>~01/30 予備期間
+
+***
+### 使用フリー素材
+7B様(Dispell.net)
